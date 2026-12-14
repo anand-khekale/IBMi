@@ -10,7 +10,7 @@
   "author": "AnandK",
   "license": "ISC",
   "dependencies": {
-    "idb-pconnector": "^1.0.8",
+    "idb-pconnector": "^1.2.0",
     "needle": "^2.5.2"
   }
 }
